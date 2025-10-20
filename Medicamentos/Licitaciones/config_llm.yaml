@@ -1,0 +1,33 @@
+#Paths
+##Diccionarios auxiliares (SI NO EXISTEN, COMENTAR ESTAS LINEAS)
+path_diccionario_ff: Diccionarios_auxiliares/Medicamentos/Diccionario_FF.docx
+path_diccionario_pa: Diccionarios_auxiliares/Medicamentos/Diccionario_PA.docx
+##INPUT
+path_file: processed_data/VistaMedicamentos.csv
+
+Testing: TRUE
+
+#Columnas input: Descripciones, Nombres, Identificador de registro, etc
+#FIJARSE EN EL ARCXHIVO DE INPUT, EL NOMBRE DE LASS COLUMNAS
+cols_interes: ['ROWNUM','Descripcion comprador','Descripción proveedor', 'Producto']
+
+#Columnas a predecir
+cols_target: ['Principio Activo','Concentracion','Forma Farmaceutica']
+
+#Embedding y vectorstore
+embedding_model: GOOGLE #Valores posibles: GOOGLE | HF. RECOMIENDO NO USAR HF EN NADA, YA QUE EN EL 2024 CAMBIARON EL RATE LIMIT DEL USO DE SUS MODELOS Y AHORA PARA TRABAJOS COMO ESTE DONDE SE RECIBEN VARIOS DOCUMENTOS, EL USO ES MUY LIMITADO.
+chunk_size: 800
+chunk_overlap: 100
+
+#LLM
+llm_model: GOOGLE #Valores posibles: GOOGLE | HF | GPT | DEEPSEEK 
+model_version: gemini-2.0-flash-lite # gemini-2.0-flash-lite, gpt-4o-mini , deepseek-chat, gemini-2.0-flash ###OBS: CUANDO DESARROLLÉ ESTO ESTABAM ESTOS MODELOS, ENTIENDO QUIE HAN SALIDO NUEVOS, Y COMO ESTA INTEGRADO CXON LANGCHAIN ES LLEGAR Y USAR LOS MODELOS NUEVOS CAMBIANDO EL NOMBRE
+temperature: 0.3
+max_tokens: null  #Puede ser numero entero o null para dejar sin limite
+timeout: null
+max_retries: 2
+
+#Retrieval
+search_type: 'similarity'
+search_k: {'k': 5}
+
