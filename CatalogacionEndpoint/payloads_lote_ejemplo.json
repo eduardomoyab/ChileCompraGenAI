@@ -1,0 +1,23 @@
+[
+  {
+    "ROWNUM": "1",
+    "Categoria": "Computadores",
+    "DescripcionProductoComprador": "NOTEBOOK 512 GB DISCO DURO 256 GB SSD 8GB DE RAM PROCESADOR AMD RYZEN 7 PANTALLA LED IPS FULL HD 15.6 PULGADAS",
+    "DescripcionProductoProveedor": "NOTEBOOK HP PAVILION 15-EH1005LA",
+    "productoname": "Computadores de escritorio"
+  },
+  {
+    "ROWNUM": "2",
+    "Categoria": "Computadores",
+    "DescripcionProductoComprador": "DESKTOP ALL IN ONE INTEL CORE I5 16GB RAM 1TB SSD PANTALLA 24 PULGADAS",
+    "DescripcionProductoProveedor": "ALL IN ONE LENOVO IDEACENTRE 3",
+    "productoname": "Computadores de escritorio"
+  },
+  {
+    "ROWNUM": "3",
+    "Categoria": "Computadores",
+    "DescripcionProductoComprador": "COMPUTADOR DE ESCRITORIO INTEL CORE I7 32GB RAM 512GB SSD TARJETA GRAFICA NVIDIA",
+    "DescripcionProductoProveedor": "DESKTOP HP PRODESK 600 G6",
+    "productoname": "Computadores de escritorio"
+  }
+]
